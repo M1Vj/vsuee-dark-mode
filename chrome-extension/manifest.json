@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "VSUEE Dark Mode",
+  "version": "1.2.0",
+  "author": "Vj Mabansag",
+  "description": "VSU-branded dark mode for elearning.vsu.edu.ph \u2014 by Vj Mabansag.",
+  "homepage_url": "https://github.com/M1Vj/vsuee-dark-mode",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://elearning.vsu.edu.ph/*",
+        "http://elearning.vsu.edu.ph/*"
+      ],
+      "css": [
+        "dark.css"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
