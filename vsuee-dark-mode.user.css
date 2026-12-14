@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           VSUEE Dark Mode (elearning.vsu.edu.ph)
 @namespace      https://github.com/M1Vj/vsuee-dark-mode
-@version        1.2.0
+@version        1.2.1
 @description    Comprehensive VSU-branded dark mode for Visayas State University E-Learning Environment (Moodle 4.5 / Academi theme).
 @author         Vj Mabansag (https://github.com/M1Vj)
 @homepageURL    https://github.com/M1Vj/vsuee-dark-mode
@@ -382,6 +382,28 @@
 
   html:root .tertiary-navigation .navitem-divider {
     background-color: var(--vsu-border) !important;
+  }
+
+  html:root .tertiary-navigation.full-width-bottom-border {
+    border-bottom-color: var(--vsu-border) !important;
+  }
+
+  html:root .tertiary-navigation .navitem .dropdown .dropdown-toggle,
+  html:root .tertiary-navigation .navitem .extrafilters .dropdown-toggle,
+  html:root .tertiary-navigation .navitem .dropdown-toggle,
+  html:root .tertiary-navigation .navitem .btn {
+    color: var(--vsu-text) !important;
+    background-color: var(--vsu-surface-2) !important;
+    border-color: var(--vsu-border-strong) !important;
+  }
+
+  html:root .tertiary-navigation .navitem .dropdown .dropdown-toggle:hover,
+  html:root .tertiary-navigation .navitem .extrafilters .dropdown-toggle:hover,
+  html:root .tertiary-navigation .navitem .dropdown-toggle:hover,
+  html:root .tertiary-navigation .navitem .btn:hover {
+    color: #ffffff !important;
+    background-color: var(--vsu-surface-hover) !important;
+    border-color: var(--vsu-green-accent) !important;
   }
 
   html:root .secondary-navigation .moremenu.navigation .nav-tabs .nav-item,
@@ -1064,6 +1086,10 @@
   html:root .grade-report-user .user-grade tbody tr,
   html:root .path-grade-report-user .user-grade td.item,
   html:root .grade-report-user .user-grade td.item,
+  html:root .path-grade-report-user .user-grade th.column-itemname,
+  html:root .grade-report-user .user-grade th.column-itemname,
+  html:root .path-grade-report-user .user-grade th.column-itemname:not(.header,.category,.baggt,.baggb),
+  html:root .grade-report-user .user-grade th.column-itemname:not(.header,.category,.baggt,.baggb),
   html:root .path-grade-report-grader .gradeparent tr .cell,
   html:root .path-grade-edit-tree .gradetree-wrapper .setup-grades.generaltable tr.item td {
     background-color: var(--vsu-surface-2) !important;
@@ -1099,9 +1125,28 @@
   html:root .path-grade-report-user .user-grade th.category,
   html:root .grade-report-user .user-grade th.category,
   html:root .path-grade-edit-tree .gradetree-wrapper .setup-grades.generaltable tr.category td,
+  html:root .user-grade .baggt,
+  html:root .user-grade .baggb,
+  html:root .path-grade-report-user .user-grade .baggt,
+  html:root .path-grade-report-user .user-grade .baggb,
+  html:root .grade-report-user .user-grade .baggt,
+  html:root .grade-report-user .user-grade .baggb,
   html:root .user-grade td.baggt,
-  html:root .user-grade td.baggb {
+  html:root .user-grade td.baggb,
+  html:root .user-grade th.baggt,
+  html:root .user-grade th.baggb {
     background-color: var(--vsu-surface-3) !important;
+    color: var(--vsu-text) !important;
+  }
+
+  html:root .path-grade-report-user .user-grade th.category a.toggle-category i,
+  html:root .grade-report-user .user-grade th.category a.toggle-category i {
+    color: var(--vsu-text) !important;
+  }
+
+  html:root .user-grade th.column-itemname img.icon,
+  html:root .user-grade img.itemicon {
+    filter: brightness(0) invert(0.84) !important;
   }
 
   /* Assignments, Rubrics, Turnitin & Workshops (AFTER tables so status colors win) */
@@ -1205,6 +1250,75 @@
   html:root #mod_turnitintooltwo_course_browser_table .even .sorting_1,
   html:root .mod_turnitintooltwo_submissions_data_table .even .sorting_1 {
     background: var(--vsu-surface) !important;
+  }
+
+  /* Turnitin jQuery UI tabs, panels, wrappers & action links */
+  html:root .ui-widget-content,
+  html:root .ui-tabs,
+  html:root .ui-tabs .ui-tabs-panel,
+  html:root .mod_turnitintooltwo .ui-widget-content,
+  html:root .mod_turnitintooltwo .ui-tabs-panel,
+  html:root .mod_turnitintooltwo .dataTables_wrapper,
+  html:root .mod_turnitintooltwo_listbar {
+    background: var(--vsu-surface) !important;
+    background-image: none !important;
+    border-color: var(--vsu-border) !important;
+    color: var(--vsu-text) !important;
+  }
+
+  html:root .ui-widget-header,
+  html:root .ui-tabs .ui-tabs-nav,
+  html:root .mod_turnitintooltwo .ui-widget-header {
+    background: var(--vsu-surface-2) !important;
+    background-image: none !important;
+    border-color: var(--vsu-border) !important;
+    color: var(--vsu-text) !important;
+  }
+
+  html:root .ui-state-default,
+  html:root .ui-widget-content .ui-state-default,
+  html:root .ui-widget-header .ui-state-default {
+    background: var(--vsu-surface-3) !important;
+    background-image: none !important;
+    border-color: var(--vsu-border-strong) !important;
+    color: var(--vsu-text-secondary) !important;
+  }
+
+  html:root .ui-state-active,
+  html:root .ui-widget-content .ui-state-active,
+  html:root .ui-widget-header .ui-state-active,
+  html:root .ui-tabs .ui-tabs-nav li.ui-tabs-active {
+    background: var(--vsu-green-deep) !important;
+    background-image: none !important;
+    border-color: var(--vsu-green-accent) !important;
+    color: #ffffff !important;
+  }
+
+  html:root .ui-state-active a,
+  html:root .ui-state-active a:link,
+  html:root .ui-state-active a:visited {
+    color: #ffffff !important;
+  }
+
+  html:root .mod_turnitintooltwo .refresh_link,
+  html:root .mod_turnitintooltwo .refresh_link i,
+  html:root .mod_turnitintooltwo .fa,
+  html:root .mod_turnitintooltwo span.link,
+  html:root .tii_links_container a.rubric_view_pp_launch,
+  html:root .tii_links_container a.peermark_reviews_pp_launch {
+    color: var(--vsu-green-accent) !important;
+  }
+
+  html:root #mod_turnitintooltwo_course_browser_table .late_submission,
+  html:root .mod_turnitintooltwo_submissions_data_table .late_submission {
+    color: var(--vsu-danger-text) !important;
+  }
+
+  html:root .tii_checkagainstnote,
+  html:root .tii_genspeednote {
+    background: var(--vsu-info-bg) !important;
+    border-color: var(--vsu-info-border) !important;
+    color: var(--vsu-info-text) !important;
   }
 
   html:root .path-mod-book .btn-previous,
